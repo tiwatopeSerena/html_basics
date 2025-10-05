@@ -1,0 +1,16 @@
+table {
+    border-collapse: collapse;
+}
+td {
+    border: 2px solid black;
+    padding: 5px;
+}
+tr:nth-child(even) {
+    background-color: rgb(240, 152, 20);
+}
+tr:nth-child(odd) {
+    background-color: rgb(97, 97, 155);
+}
+th {
+    font-size: 2.5rem;
+}

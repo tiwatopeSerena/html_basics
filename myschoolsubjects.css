@@ -1,0 +1,34 @@
+body{
+    background-image: url(panda1.jpg);
+}
+
+#math {
+    color: rgb(23, 175, 94);font-size: 3rem;background-color: rgb(197, 143, 72);
+}
+#english {
+    background-color: rgb(23, 7, 109); color: blue; font-size: 2rem;
+}
+#history {
+    color: brown;font-size: 3rem;background-color: rgb(155, 149, 65);
+}
+#computer {
+    background-color: rgb(72, 143, 51); color: rgb(0, 76, 139);font-size: 2rem;
+}
+#basic {
+    color: blueviolet;font-size: 3rem;background-color: rgb(8, 6, 1);
+}
+#phe {
+    background-color:red;color: rgb(105, 92, 179);font-size: 2rem;
+}
+#cca {
+    color: rgb(223, 25, 25);font-size: 3rem;background-color: rgb(196, 40, 196);
+}
+#crs {
+    background-color: blue;color: rgb(199, 41, 29);font-size: 2rem;
+}
+#verbal {
+    color: rgb(190, 136, 65);font-size: 3rem;background-color: brown;
+}
+#quant {
+    background-color: aqua;color: chocolate;font-size: 2rem;
+}
