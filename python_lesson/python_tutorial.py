@@ -1,6 +1,6 @@
 print(f"HELLO WORLD")
-name = "Tiwatope" 
-age = 12
+name = "Newton" 
+age = 6
 introduction = f"Good day everyone. My name is {name} and I am {age} year old"
 print(introduction)
 
